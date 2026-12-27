@@ -5,4 +5,4 @@
 Large Language Model from Scratch.
 
 ## Acknowledgments
-Reference: Building a Large Language Model (From Scratch) by Sebastian Raschka.
+Reference: Build a Large Language Model (From Scratch) by Sebastian Raschka.
